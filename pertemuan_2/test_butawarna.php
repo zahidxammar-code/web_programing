@@ -19,28 +19,40 @@
   $input6 = $_POST['angka6'];
 
   if ($input1 == 6) {
-    $hasil1 = "lulus";
-  } else{ $hasil1 = "salah";}
+    $hasil1 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input1 == null){
+    $hasil1 = "isi dulu woi";
+  } else{ $hasil1 = "<span class='text-danger'>SALAH</span>";}
 
   if ($input2 == 8) {
-    $hasil2 = "lulus";
-  } else{ $hasil2 = "salah";}
+    $hasil2 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input2 == null){
+    $hasil2 = "isi dulu woi";
+  } else{ $hasil2 = "<span class='text-danger'>SALAH</span>";}
 
   if ($input3 == 5) {
-    $hasil3 = "lulus";
-  } else{ $hasil3 = "salah";}
+    $hasil3 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input3 == null){
+    $hasil3 = "isi dulu woi";
+  } else{ $hasil3 = "<span class='text-danger'>SALAH</span>";}
 
   if ($input4 == 2) {
-    $hasil4 = "lulus";
-  } else{ $hasil4 = "salah";}
+    $hasil4 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input4 == null){
+    $hasil4 = "isi dulu woi";
+  } else{ $hasil4 = "<span class='text-danger'>SALAH</span>";}
 
   if ($input5 == 6) {
-    $hasil5 = "lulus";
-  } else{ $hasil5 = "salah";}
+    $hasil5 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input5 == null){
+    $hasil5 = "isi dulu woi";
+  } else{ $hasil5 = "<span class='text-danger'>SALAH</span>";}
 
   if ($input6 == 8) {
-    $hasil6 = "lulus";
-  } else{ $hasil6 = "salah";}
+    $hasil6 = "<span class='text-success'>BENAR</span>";
+  } elseif ($input6 == null){
+    $hasil6 = "isi dulu woi";
+  } else{ $hasil6 = "<span class='text-danger'>SALAH</span>";}
  }
  ?>
 
@@ -138,25 +150,26 @@
 
             </form>
 
-             <?php if ($hasil1 !== null): ?>
+      <div class="heading bg-secondary pt-3 my-5 rounded-2">   
+           <h5 class="hasil text-white text-center "><strong>HASIL:</strong></h5>
+      <div class="card shadow p-3"  style="">
+        <?php if ($hasil1 !== null): ?>
              
-                
-
-                <strong>Nama:</strong> <?= $inputnama ?>
-
+                  <strong>Nama:</strong> <?= $inputnama ?>
             <div class="alert alert-warning m-2">
-               <p><strong>soal 1:</strong></p> <?= $hasil1 ?>
-               <p><strong>soal 2:</strong></p> <?= $hasil2 ?> 
-               <p><strong>soal 3:</strong></p> <?= $hasil3 ?> 
-               <p><strong>soal 4:</strong></p> <?= $hasil4 ?> 
-               <p><strong>soal 5:</strong></p> <?= $hasil5 ?> 
-               <p><strong>soal 6:</strong></p> <?= $hasil6 ?> 
+               <p><strong>soal 1: </strong><?=$hasil1 ?> </p>
+               <p><strong>soal 2: </strong><?=$hasil2 ?> </p>
+               <p><strong>soal 3: </strong><?=$hasil3 ?> </p>
+               <p><strong>soal 4: </strong><?=$hasil4 ?> </p>
+               <p><strong>soal 5: </strong><?=$hasil5 ?> </p>
+               <p><strong>soal 6: </strong><?=$hasil6 ?> </p>
             </div>
 
-            <?php endif; ?>
+             <?php endif; ?>
+      </div>
+      </div>
+      
 
-           
-            
         </div>
     </div>
 
